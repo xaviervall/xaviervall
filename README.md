@@ -17,8 +17,8 @@ Vengo del lado del negocio: más de 25 años como comercial técnico en el secto
 |---|---|---|
 | [enkoria Events](https://github.com/xaviervall/portfolio-hiperautomatizacion/blob/main/casos/enkoria/README.md) | Asistente por WhatsApp para ferias y fiestas populares, con panel para organizador y expositores | n8n · PostgreSQL + pgvector · Gemini · WhatsApp Cloud API · MCP |
 | [enkoria Hotels](https://github.com/xaviervall/portfolio-hiperautomatizacion/blob/main/casos/enkoria/README.md#enkoria-hotels) | Conserje virtual por voz (dispositivo en la habitación) y WhatsApp | ESP32-S3 · n8n · Gemini · STT/TTS |
-| [Cotizador de memorias de obra](https://github.com/xaviervall/portfolio-hiperautomatizacion/blob/main/casos/cotizador-memorias-de-obra/README.md) | De un email con una memoria de obra a una oferta en PDF: de 45 a 5 minutos | n8n · Claude · Excel · LibreOffice |
-| [Trabajo final de máster](https://github.com/xaviervall/portfolio-hiperautomatizacion/tree/main/casos/tfm-presupuestacion-autobuses) | Automatización de la presupuestación de una empresa de autobuses | n8n · Claude · UiPath · Airtable |
+| [Cotizador de memorias de obra](https://github.com/xaviervall/portfolio-hiperautomatizacion/blob/main/casos/cotizador-memorias-de-obra/README.md) | Herramienta interna de mi agencia comercial: de un email con una memoria de obra a una oferta en PDF, de 45 a 5 minutos | n8n · Claude · Excel · LibreOffice |
+| [Trabajo final de máster](https://github.com/xaviervall/portfolio-hiperautomatizacion/tree/main/casos/tfm-presupuestacion-autobuses) | Automatización de la presupuestación de una empresa de autobuses, con Natalia Grech | n8n · Claude · Airtable · Google Maps |
 
 ## Formación
 
